@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:sans-serif;
+    background:#f4f7fc;
+}
+
+/* Hero */
+
+.hero{
+    height:90vh;
+
+    background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e")
+    center/cover;
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-overlay{
+    background:rgba(0,0,0,.6);
+
+    padding:50px;
+
+    border-radius:20px;
+
+    color:white;
+
+    text-align:center;
+}
+
+.hero-overlay h1{
+    font-size:60px;
+}
+
+.hero-overlay p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+/* Cards */
+
+.service-card{
+    overflow:hidden;
+
+    border:none;
+
+    transition:.4s;
+}
+
+.service-card img{
+    height:250px;
+
+    object-fit:cover;
+}
+
+.service-card:hover{
+    transform:translateY(-15px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+/* Contact */
+
+.contact-section{
+    padding:80px 0;
+
+    background:linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+    );
+}
+
+.contact-box{
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+/* Footer */
+
+footer{
+    background:#111;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+/* Buttons */
+
+.btn{
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
